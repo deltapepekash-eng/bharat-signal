@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T10:57:43Z",
-  "updated_ist": "25 Dec 2026 \u00b7 16:27 IST",
+  "updated": "2026-12-25T16:56:29Z",
+  "updated_ist": "25 Dec 2026 \u00b7 22:26 IST",
   "version": "3.1",
   "indicators": {
     "gdp": {
@@ -2053,7 +2053,7 @@
   },
   "flows": {
     "date": "25 Dec 2026",
-    "updated": "2026-12-25T10:57:49Z",
+    "updated": "2026-12-25T16:56:35Z",
     "categories": [
       {
         "category": "DII",
